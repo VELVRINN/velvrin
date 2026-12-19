@@ -3,6 +3,8 @@
 > **Author**: Nishant bhati · **Repo**: [github.com/VELVRINN/velvrin](https://github.com/VELVRINN/velvrin) · **Advent of TabPFN-4 Submission** · **Tracks**: *Apply It* + *Integrate It* + *Get the Most Out of It*  
 > **Two industrial datasets (classification + regression), zero feature encoding, zero hyperparameter tuning, strict temporal splits with embargoes, 1,000-resample paired block-bootstrap 95% CIs, and a switch-on-tomorrow DuckDB → TabPFN-4 KV-cache nightly CLI.**
 
+> **[▶ Watch the 3-Minute Walkthrough Video on YouTube](https://www.youtube.com/watch?v=WKPIh7AZVG4)** — Full 1080p narrated overview of the 4M AML fraud, Smart-1M vs. Full-4M, 2.86M London smart-meter, and 7.17s KV-cache results (`3:02`).
+
 ## Executive Summary
 
 - **4M AML Fraud Detection (`+45.7%` vs TabPFN-3.5 max, `3.29×` vs Best 4M GBDT)**: On IBM AML `HI-Small_Trans.csv` (`Sep 9–10` future holdout, 859 laundering cases), zero-tuning **TabPFN-4 (4M)** reaches **`0.6364` Weighted PR-AUC** (`95% CI [0.580, 0.686]`) and **`447.2` Alerts@90% Recall / 10k** — beating **TabPFN-3.5 (1M cap)** (`0.4367`, `842.7`), **Smart-1M Fraud-Retained + Dal Pozzolo** (`0.5466`, `482.2`), and **engineered 4M LightGBM** (`0.1935`, `986.9`) with **`p = 0.002` (1,000/1,000 paired hourly block-bootstrap wins on PR-AUC & Log-Loss)**.

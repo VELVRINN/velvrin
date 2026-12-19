@@ -13,6 +13,9 @@ Build a winning €500 Advent of TabPFN-4 submission executing ALL heavy compute
 - **Final Quota Status**: **`18,308,305 / 20,000,000`** monthly used (**`1,691,695` remaining**; exact 1-token reconciliation). Today (`2026-12-19 UTC`) used **`4,297,374 / 5,000,000`** (`702,626` daily buffer).
 
 ## Done
+- **Advent of TabPFN-4 (Door 1) Submission — COMPLETE**:
+  - Public GitHub repo: `https://github.com/VELVRINN/velvrin` (commit `758f49d`+, HTTP 200, MIT license, 7 plots + clean `public_release/` kernels).
+  - Live 3-minute walkthrough video (YouTube): `https://www.youtube.com/watch?v=WKPIh7AZVG4` (`3:02`, 1080p, linked prominently at the top of `README.md`).
 - **Narrated Walkthrough Video v11 Rendered & Downloaded (0 TabPFN tokens, Kaggle Cloud CPU)**:
   - `exports/walkthrough_1080p.mp4` (`34.92 MB`, `1920x1080`, `30 fps`, H.264 / AAC `48 kHz`), `exports/render_summary.json`, `exports/walkthrough.srt`.
   - Kokoro-82M (`am_michael`, Python 3.12 venv + `torch==2.6.0+cpu`, build wall time `459.0s`, 14 cues, all 11 slides).
@@ -36,14 +39,14 @@ Build a winning €500 Advent of TabPFN-4 submission executing ALL heavy compute
   - Verified `make reproduce`, `make dry-run`, `make audit-secrets`, headless Streamlit `AppTest` (0 exceptions, 0 deprecation warnings), and live `get_api_usage()`.
 
 ## In progress
-- Pushing `main` to public `https://github.com/VELVRINN/velvrin.git` and awaiting user review of v11 `exports/walkthrough_1080p.mp4`.
+- None for Door 1 submission (GitHub repo and YouTube walkthrough are both live).
 
 ## Decisions
-- `git 2.54.0` installed (not yet initialized, no `user.name`/`user.email`); `gh` CLI not installed.
-- Do not initialize/push public repo or delete `avioon/tabpfn4-private-token` until user approves.
+- Public GitHub repo live at `https://github.com/VELVRINN/velvrin` (`git` author `Nishant bhati <VELVRINN@users.noreply.github.com>`); `gh` CLI not installed.
+- Do not delete `avioon/tabpfn4-private-token` or flip Kaggle notebooks public until user approves.
 
 ## Known bugs
 - None.
 
 ## Next step
-- User previews `exports/walkthrough_1080p.mp4` (3:02), uploads to YouTube, and approves migrating Kaggle notebooks from `avioon/tabpfn4-private-token` to Kaggle Secrets + deleting the private dataset.
+- Optional: migrate Kaggle notebooks from `avioon/tabpfn4-private-token` to Kaggle Secrets, remove the private dataset, and flip `kaggle_kernels/public_release/*` public when ready.
