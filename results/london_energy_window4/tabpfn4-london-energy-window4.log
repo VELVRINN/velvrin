@@ -1,0 +1,13 @@
+[{"stream_name":"stdout","time":17.479417737,"data":"Authenticated tabpfn-client 0.11.6 (token never logged).\n"}
+,{"stream_name":"stdout","time":17.760945961,"data":"Window 4 Start Usage: Currently, you have used 14010931 of the allowed limit of 20000000 credits. The limit will reset at 2027-01-01 00:00:00 UTC.\n"}
+,{"stream_name":"stdout","time":111.756033694,"data":"[FITTED \u0026 SAVED] ENG-V4-FULL-2.85M (2,858,279 rows) -\u003e ENG-V4-FULL-2.85M_model.json | fit=86.5s\n"}
+,{"stream_name":"stdout","time":312.852762488,"data":"[DONE] ENG-V4-FULL-2.85M (combined 35.3k) | MAE=1.9700 RMSE=3.3897 WAPE=17.15% CRPS=1.3860 PeakGridErr=3.06% | fit=86.5s pred=200.8s | billed=2,210,143 (est=2,128,018)\n"}
+,{"stream_name":"stdout","time":313.415782757,"data":"\n"}
+,{"stream_name":"stdout","time":313.415822224,"data":"Window 4 COMPLETE! Final usage: Currently, you have used 16221074 of the allowed limit of 20000000 credits. The limit will reset at 2027-01-01 00:00:00 UTC.\n"}
+,{"stream_name":"stderr","time":316.907571225,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":316.907608094,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":317.201397213,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":317.201426988,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":318.093420109,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":319.329604322,"data":"[NbConvertApp] Writing 334037 bytes to __results__.html\n"}
+]

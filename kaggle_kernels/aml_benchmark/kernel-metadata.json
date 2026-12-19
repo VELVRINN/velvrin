@@ -1,0 +1,18 @@
+{
+  "id": "avioon/tabpfn4-aml-day1",
+  "title": "TabPFN4 AML Day1",
+  "code_file": "run_aml_day1.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "ealtman2019/ibm-transactions-for-anti-money-laundering-aml",
+    "avioon/tabpfn4-private-token"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

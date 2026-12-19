@@ -1,0 +1,17 @@
+[{"stream_name":"stdout","time":23.706715475,"data":"Authenticated tabpfn-client 0.11.6 (token never logged).\n"}
+,{"stream_name":"stdout","time":23.895586372,"data":"Window 2 Start Usage: Currently, you have used 5491874 of the allowed limit of 20000000 credits. The limit will reset at 2027-01-01 00:00:00 UTC. | Hardware: {\"platform\": \"Linux-6.18.55+-x86_64-with-glibc2.39\", \"python\": \"3.13.18\", \"logical_cores\": 4, \"ram_gb\": 31.3, \"duckdb\": \"1.3.2\", \"tabpfn_client\": \"0.11.6\", \"dedup_datasets\": \"false\"}\n"}
+,{"stream_name":"stdout","time":656.597945214,"data":"[FITTED \u0026 SAVED] AML-V4-FULL-4M -\u003e AML-V4-FULL-4M_model.json | fit_wall=624.5s | fit_billed=2,206,948\n"}
+,{"stream_name":"stdout","time":875.215373157,"data":"[DONE] AML-V4-FULL-4M | PR-AUC=0.6364 ROC=0.9873 LL=0.00338 Alerts@90=447.2/10k FX$1%=0.992 | fit=624.5s pred=215.9s | fit_tok=2,206,948 pred_tok=501,711\n"}
+,{"stream_name":"stdout","time":884.773409984,"data":"[DONE] AML-V4-FULL-KV2 | WARM predict=9.4s (fit=0.0s) | billed=501,705 | rem_day=1,789,636\n"}
+,{"stream_name":"stdout","time":925.633374732,"data":"[DONE] AML-V35-100K   | PR-AUC=0.1519 ROC=0.9618 Alerts@90=1379.2/10k FX$1%=0.180 | fit=15.5s pred=20.8s | billed=15,468 (est=15,468) | rem_day=1,774,168\n"}
+,{"stream_name":"stdout","time":1201.956441187,"data":"[DONE] AML-V35-500K   | PR-AUC=0.3197 ROC=0.9737 Alerts@90=1005.5/10k FX$1%=0.400 | fit=48.7s pred=223.2s | billed=260,151 (est=260,151) | rem_day=1,514,017\n"}
+,{"stream_name":"stdout","time":2077.568437409,"data":"[DONE] AML-V35-1M     | PR-AUC=0.4367 ROC=0.9775 Alerts@90=842.7/10k FX$1%=0.562 | fit=70.0s pred=799.8s | billed=1,003,399 (est=1,003,399) | rem_day=510,618\n"}
+,{"stream_name":"stdout","time":2078.181838992,"data":"\n"}
+,{"stream_name":"stdout","time":2078.181936958,"data":"Window 2 (AML Full 4M KV-Cache + v3.5 Parity) COMPLETE! Final usage: Currently, you have used 9981256 of the allowed limit of 20000000 credits. The limit will reset at 2027-01-01 00:00:00 UTC.\n"}
+,{"stream_name":"stderr","time":2083.945381972,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2083.945446881,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2084.580830076,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2084.580920864,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2085.902954993,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2087.741979439,"data":"[NbConvertApp] Writing 365498 bytes to __results__.html\n"}
+]

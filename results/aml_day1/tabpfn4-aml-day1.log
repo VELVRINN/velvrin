@@ -1,0 +1,113 @@
+[{"stream_name":"stdout","time":22.86497949,"data":"Authenticated tabpfn-client 0.11.6 (token never logged).\n"}
+,{"stream_name":"stdout","time":22.98932333,"data":"Start usage: Currently, you have used 12000 of the allowed limit of 20000000 credits. The limit will reset at 2027-01-01 00:00:00 UTC. | Hardware: {\"platform\": \"Linux-6.18.55+-x86_64-with-glibc2.39\", \"python\": \"3.13.18\", \"logical_cores\": 4, \"ram_gb\": 31.3, \"duckdb\": \"1.3.2\", \"tabpfn_client\": \"0.11.6\", \"dedup_datasets\": \"false\"}\n"}
+,{"stream_name":"stdout","time":39.037703623,"data":"DuckDB AML ETL ready in 16.05s | pos=859 | neg_pool=687,347 | test_20k=20,000 | test_10k=10,000\n"}
+,{"stream_name":"stdout","time":90.411455515,"data":"\n"}
+,{"stream_name":"stdout","time":90.411497923,"data":"=== 10k-ROW fit_with_cache SPLIT PROBE RESULT ===\n"}
+,{"stream_name":"stdout","time":90.411504383,"data":"{\n"}
+,{"stream_name":"stdout","time":90.411508744,"data":"  \"probe_run\": \"AML-V4-100K\",\n"}
+,{"stream_name":"stdout","time":90.411512128,"data":"  \"est_single_quote_20k\": 10000,\n"}
+,{"stream_name":"stdout","time":90.411515156,"data":"  \"actual_billed_delta_20k\": 59016,\n"}
+,{"stream_name":"stdout","time":90.411518237,"data":"  \"billing_ratio\": 5.902,\n"}
+,{"stream_name":"stdout","time":90.411521122,"data":"  \"split_2x_detected\": true,\n"}
+,{"stream_name":"stdout","time":90.411524285,"data":"  \"selected_holdout_mode\": \"10k\",\n"}
+,{"stream_name":"stdout","time":90.4115565,"data":"  \"server_timings\": {\n"}
+,{"stream_name":"stdout","time":90.411560274,"data":"    \"fit\": {\n"}
+,{"stream_name":"stdout","time":90.411563206,"data":"      \"elapsed_s\": 28.431,\n"}
+,{"stream_name":"stdout","time":90.41156619,"data":"      \"queue_wait_s\": 0.309,\n"}
+,{"stream_name":"stdout","time":90.41156917,"data":"      \"train_set_transform_s\": 16.644,\n"}
+,{"stream_name":"stdout","time":90.411572191,"data":"      \"fit_s\": 11.477\n"}
+,{"stream_name":"stdout","time":90.41157515,"data":"    },\n"}
+,{"stream_name":"stdout","time":90.411577944,"data":"    \"predict\": {\n"}
+,{"stream_name":"stdout","time":90.411580832,"data":"      \"test_set_transform_queue_wait_s\": 0.238,\n"}
+,{"stream_name":"stdout","time":90.411584076,"data":"      \"test_set_transform_s\": 5.161,\n"}
+,{"stream_name":"stdout","time":90.411587101,"data":"      \"predict_queue_wait_s\": 0.0,\n"}
+,{"stream_name":"stdout","time":90.411589979,"data":"      \"predict_s\": 7.571\n"}
+,{"stream_name":"stdout","time":90.411593047,"data":"    }\n"}
+,{"stream_name":"stdout","time":90.411595963,"data":"  }\n"}
+,{"stream_name":"stdout","time":90.411598752,"data":"}\n"}
+,{"stream_name":"stdout","time":95.792103406,"data":"[DONE] AML-V4-100K | mode=10k | PR-AUC=0.2803 ROC=0.9645 | wall=50.7s | billed=59,016 (est=10,000)\n"}
+,{"stream_name":"stdout","time":221.818380701,"data":"[DONE] AML-V4-500K     | n=  500,000 | PR-AUC=0.4716 ROC=0.9762 LL=0.00471 Alerts@90=907.2/10k | fit=91.3s pred=31.4s | billed=676,050 (est=130,075) | rem_day=4,252,934\n"}
+,{"stream_name":"stdout","time":424.208106542,"data":"[DONE] AML-V4-1M-REC   | n=1,000,000 | PR-AUC=0.5343 ROC=0.9795 LL=0.00421 Alerts@90=740.0/10k | fit=142.1s pred=56.3s | billed=2,537,860 (est=501,700) | rem_day=1,715,074\n"}
+,{"stream_name":"stderr","time":1058.787034736,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":1058.78955714,"data":"  File \"/kaggle/src/script.py\", line 603, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":1058.7895844,"data":"    main()\n"}
+,{"stream_name":"stderr","time":1058.789589612,"data":"    ~~~~^^\n"}
+,{"stream_name":"stderr","time":1058.789594102,"data":"  File \"/kaggle/src/script.py\", line 514, in main\n"}
+,{"stream_name":"stderr","time":1058.789614808,"data":"    probs = clf.predict_proba(X_te_active)[:, 1]\n"}
+,{"stream_name":"stderr","time":1058.7896189,"data":"            ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1058.78962219,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/estimator.py\", line 1420, in predict_proba\n"}
+,{"stream_name":"stderr","time":1058.789625758,"data":"    return self._predict(X, output_type=\"probas\")\n"}
+,{"stream_name":"stderr","time":1058.789629283,"data":"           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1058.789632882,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/estimator.py\", line 1746, in _predict\n"}
+,{"stream_name":"stderr","time":1058.789636661,"data":"    results = self._send_predict(X, output_type, task_config, chunks)\n"}
+,{"stream_name":"stderr","time":1058.789640536,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/estimator.py\", line 497, in _send_predict\n"}
+,{"stream_name":"stderr","time":1058.789644411,"data":"    result = self._predict_holding(\n"}
+,{"stream_name":"stderr","time":1058.789648109,"data":"        output_type,\n"}
+,{"stream_name":"stderr","time":1058.789651534,"data":"    ...\u003c9 lines\u003e...\n"}
+,{"stream_name":"stderr","time":1058.78965518,"data":"        ),\n"}
+,{"stream_name":"stderr","time":1058.78965874,"data":"    )\n"}
+,{"stream_name":"stderr","time":1058.789662416,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/estimator.py\", line 466, in _predict_holding\n"}
+,{"stream_name":"stderr","time":1058.789666448,"data":"    output = request(accepted)\n"}
+,{"stream_name":"stderr","time":1058.789670277,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/estimator.py\", line 499, in \u003clambda\u003e\n"}
+,{"stream_name":"stderr","time":1058.78967446,"data":"    lambda on_accepted: InferenceClient.predict(\n"}
+,{"stream_name":"stderr","time":1058.789677986,"data":"                        ~~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":1058.789681251,"data":"        _clean_text_features(X),\n"}
+,{"stream_name":"stderr","time":1058.78968453,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1058.789687779,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":1058.789691276,"data":"        on_accepted=on_accepted,\n"}
+,{"stream_name":"stderr","time":1058.789694184,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1058.789697705,"data":"    ),\n"}
+,{"stream_name":"stderr","time":1058.789700615,"data":"    ^\n"}
+,{"stream_name":"stderr","time":1058.789703792,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/service_wrapper.py\", line 526, in predict\n"}
+,{"stream_name":"stderr","time":1058.789707411,"data":"    return ServiceClient.predict(\n"}
+,{"stream_name":"stderr","time":1058.789710883,"data":"           ~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":1058.78971445,"data":"        x_test=X,\n"}
+,{"stream_name":"stderr","time":1058.789717394,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1058.789720438,"data":"    ...\u003c6 lines\u003e...\n"}
+,{"stream_name":"stderr","time":1058.789724062,"data":"        on_accepted=on_accepted,\n"}
+,{"stream_name":"stderr","time":1058.789727371,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1058.789730596,"data":"    )\n"}
+,{"stream_name":"stderr","time":1058.789733783,"data":"    ^\n"}
+,{"stream_name":"stderr","time":1058.789737152,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/client.py\", line 1916, in predict\n"}
+,{"stream_name":"stderr","time":1058.789746132,"data":"    started = cls._start_predict(\n"}
+,{"stream_name":"stderr","time":1058.789749355,"data":"        fitted_train_set_id,\n"}
+,{"stream_name":"stderr","time":1058.789752527,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":1058.789755768,"data":"        thinking=thinking,\n"}
+,{"stream_name":"stderr","time":1058.789758687,"data":"    )\n"}
+,{"stream_name":"stderr","time":1058.789761789,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/client.py\", line 2062, in _start_predict\n"}
+,{"stream_name":"stderr","time":1058.789765206,"data":"    resp = cls._sync_predict(\n"}
+,{"stream_name":"stderr","time":1058.789769317,"data":"        x_test_bytes,\n"}
+,{"stream_name":"stderr","time":1058.789772319,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":1058.78977551,"data":"        client_options=client_options,\n"}
+,{"stream_name":"stderr","time":1058.789779112,"data":"    )\n"}
+,{"stream_name":"stderr","time":1058.789784128,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/client.py\", line 2093, in _sync_predict\n"}
+,{"stream_name":"stderr","time":1058.78978783,"data":"    return cls._predict(\n"}
+,{"stream_name":"stderr","time":1058.789791103,"data":"           ~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":1058.789794552,"data":"        req=InlinePredictRequest(\n"}
+,{"stream_name":"stderr","time":1058.789797805,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1058.789800871,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":1058.789814097,"data":"        headers=client_options.headers,\n"}
+,{"stream_name":"stderr","time":1058.789817845,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1058.789821629,"data":"    )\n"}
+,{"stream_name":"stderr","time":1058.789825171,"data":"    ^\n"}
+,{"stream_name":"stderr","time":1058.789828325,"data":"  File \"/usr/local/lib/python3.13/dist-packages/backoff/_sync.py\", line 105, in retry\n"}
+,{"stream_name":"stderr","time":1058.789832042,"data":"    ret = target(*args, **kwargs)\n"}
+,{"stream_name":"stderr","time":1058.789835292,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/client.py\", line 2677, in _predict\n"}
+,{"stream_name":"stderr","time":1058.789838781,"data":"    resp = cls._validate_response(\n"}
+,{"stream_name":"stderr","time":1058.789842348,"data":"        res,\n"}
+,{"stream_name":"stderr","time":1058.78984584,"data":"    ...\u003c2 lines\u003e...\n"}
+,{"stream_name":"stderr","time":1058.789849224,"data":"        error_models=_INLINE_PREDICT_ERRORS if inline else _PREDICT_FAILED_ERRORS,\n"}
+,{"stream_name":"stderr","time":1058.789853003,"data":"    )\n"}
+,{"stream_name":"stderr","time":1058.789856102,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/client.py\", line 2987, in _validate_response\n"}
+,{"stream_name":"stderr","time":1058.789859825,"data":"    ServiceClient._raise_http_error(response, method_name, body, message)\n"}
+,{"stream_name":"stderr","time":1058.789863336,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":1058.789866892,"data":"  File \"/usr/local/lib/python3.13/dist-packages/tabpfn_client/client.py\", line 2873, in _raise_http_error\n"}
+,{"stream_name":"stderr","time":1058.78987047,"data":"    raise RuntimeError(error_message)\n"}
+,{"stream_name":"stderr","time":1058.789874506,"data":"RuntimeError: Fail to call predict: [HTTP 429] Daily usage limit reached. Your daily limit is 5000000 tokens. Resets at 2026-12-17 00:00:00 UTC. To learn more or request an increase: https://platform.priorlabs.ai/account/usage. Report trace ID: 602895cdca0a41d69f922f7483f5e7cf.\n"}
+,{"stream_name":"stderr","time":1063.422204194,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1063.422243375,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1063.821473359,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1063.821506597,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1064.791779283,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1066.372641125,"data":"[NbConvertApp] Writing 381087 bytes to __results__.html\n"}
+]

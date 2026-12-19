@@ -1,0 +1,35 @@
+# Secrets & environment
+.env
+.env.*
+*.textClipping
+api keys*
+kaggle api key*
+.kaggle_secret_staging/
+video_assets_staging/
+archive/
+exports/
+exports/*.mp4
+exports/*.log
+*api_key*
+*secret*
+*token*
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Data & caches
+data/raw/
+data/cache/
+*.parquet
+*.csv
+*.zip
+*.gz
+
+# macOS / OS
+.DS_Store
+Thumbs.db

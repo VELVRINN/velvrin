@@ -1,0 +1,96 @@
+[{"stream_name":"stdout","time":16.15768557,"data":"Hardware: {\"platform\": \"Linux-6.18.55+-x86_64-with-glibc2.39\", \"python\": \"3.13.18\", \"logical_cores\": 4, \"ram_gb\": 31.3, \"duckdb\": \"1.3.2\", \"lightgbm\": \"4.6.0\"}\n"}
+,{"stream_name":"stdout","time":31.820764553,"data":"=== LONDON ENERGY HYGIENE AUDIT PASSED ===\n"}
+,{"stream_name":"stdout","time":31.820813505,"data":"{\n"}
+,{"stream_name":"stdout","time":31.820819499,"data":"  \"dataset\": \"Smart Meters in London Daily Panel\",\n"}
+,{"stream_name":"stdout","time":31.820825379,"data":"  \"raw_daily_rows\": 3510433,\n"}
+,{"stream_name":"stdout","time":31.820830318,"data":"  \"dropped_partial_days_energy_count_lt_48\": 41081,\n"}
+,{"stream_name":"stdout","time":31.820834336,"data":"  \"train_pool_rows\": 2858279,\n"}
+,{"stream_name":"stdout","time":31.820839104,"data":"  \"train_min_day\": \"2011-11-24\",\n"}
+,{"stream_name":"stdout","time":31.820843345,"data":"  \"train_max_day\": \"2013-10-29\",\n"}
+,{"stream_name":"stdout","time":31.820847085,"data":"  \"train_mean_kwh\": 9.9053,\n"}
+,{"stream_name":"stdout","time":31.82085086,"data":"  \"embargo_rows_oct30_31\": 10270,\n"}
+,{"stream_name":"stdout","time":31.820854953,"data":"  \"embargo_gap_days\": 3,\n"}
+,{"stream_name":"stdout","time":31.820859922,"data":"  \"winter_test_pool_rows\": 600803,\n"}
+,{"stream_name":"stdout","time":31.820863591,"data":"  \"winter_test_days\": 119,\n"}
+,{"stream_name":"stdout","time":31.820867771,"data":"  \"test_20k_rows\": 20000,\n"}
+,{"stream_name":"stdout","time":31.820871815,"data":"  \"test_20k_unique_days\": 119,\n"}
+,{"stream_name":"stdout","time":31.820876555,"data":"  \"peak_days_selected_by_weather_tempMin\": [\n"}
+,{"stream_name":"stdout","time":31.820880219,"data":"    \"2013-11-20\",\n"}
+,{"stream_name":"stdout","time":31.820883715,"data":"    \"2014-01-12\",\n"}
+,{"stream_name":"stdout","time":31.820887594,"data":"    \"2013-11-19\"\n"}
+,{"stream_name":"stdout","time":31.820891599,"data":"  ],\n"}
+,{"stream_name":"stdout","time":31.820895154,"data":"  \"test_peak_rows\": 15310,\n"}
+,{"stream_name":"stdout","time":31.820899023,"data":"  \"n_features\": 29,\n"}
+,{"stream_name":"stdout","time":31.820902786,"data":"  \"features\": [\n"}
+,{"stream_name":"stdout","time":31.820906473,"data":"    \"dow\",\n"}
+,{"stream_name":"stdout","time":31.820909904,"data":"    \"month\",\n"}
+,{"stream_name":"stdout","time":31.820913783,"data":"    \"day_of_year\",\n"}
+,{"stream_name":"stdout","time":31.820917415,"data":"    \"is_weekend\",\n"}
+,{"stream_name":"stdout","time":31.82092117,"data":"    \"is_bank_holiday\",\n"}
+,{"stream_name":"stdout","time":31.820924979,"data":"    \"temperatureMax\",\n"}
+,{"stream_name":"stdout","time":31.82092869,"data":"    \"temperatureMin\",\n"}
+,{"stream_name":"stdout","time":31.820932624,"data":"    \"temperatureHigh\",\n"}
+,{"stream_name":"stdout","time":31.820942854,"data":"    \"temperatureLow\",\n"}
+,{"stream_name":"stdout","time":31.820947568,"data":"    \"dewPoint\",\n"}
+,{"stream_name":"stdout","time":31.821096038,"data":"    \"humidity\",\n"}
+,{"stream_name":"stdout","time":31.821139596,"data":"    \"pressure\",\n"}
+,{"stream_name":"stdout","time":31.821145131,"data":"    \"windSpeed\",\n"}
+,{"stream_name":"stdout","time":31.821149116,"data":"    \"cloudCover\",\n"}
+,{"stream_name":"stdout","time":31.821153053,"data":"    \"visibility\",\n"}
+,{"stream_name":"stdout","time":31.821156681,"data":"    \"uvIndex\",\n"}
+,{"stream_name":"stdout","time":31.821160309,"data":"    \"lag_1d\",\n"}
+,{"stream_name":"stdout","time":31.821164264,"data":"    \"lag_2d\",\n"}
+,{"stream_name":"stdout","time":31.821193252,"data":"    \"lag_7d\",\n"}
+,{"stream_name":"stdout","time":31.821198114,"data":"    \"lag_14d\",\n"}
+,{"stream_name":"stdout","time":31.821201642,"data":"    \"roll_mean_7d\",\n"}
+,{"stream_name":"stdout","time":31.821205863,"data":"    \"roll_std_7d\",\n"}
+,{"stream_name":"stdout","time":31.821209391,"data":"    \"roll_mean_28d\",\n"}
+,{"stream_name":"stdout","time":31.821213407,"data":"    \"LCLid\",\n"}
+,{"stream_name":"stdout","time":31.821217474,"data":"    \"stdorToU\",\n"}
+,{"stream_name":"stdout","time":31.821221371,"data":"    \"Acorn\",\n"}
+,{"stream_name":"stdout","time":31.821225158,"data":"    \"Acorn_grouped\",\n"}
+,{"stream_name":"stdout","time":31.821229196,"data":"    \"precipType\",\n"}
+,{"stream_name":"stdout","time":31.821233106,"data":"    \"icon\"\n"}
+,{"stream_name":"stdout","time":31.821236521,"data":"  ],\n"}
+,{"stream_name":"stdout","time":31.821240125,"data":"  \"duckdb_etl_s\": 15.66,\n"}
+,{"stream_name":"stdout","time":31.821243816,"data":"  \"hygiene_checks_passed\": [\n"}
+,{"stream_name":"stdout","time":31.82124741,"data":"    \"halfhourly_files_never_loaded\",\n"}
+,{"stream_name":"stdout","time":31.821251354,"data":"    \"partial_days_energy_count_lt_48_filtered_before_drop\",\n"}
+,{"stream_name":"stdout","time":31.821255568,"data":"    \"all_6_same_day_energy_stats_hard_dropped\",\n"}
+,{"stream_name":"stdout","time":31.82126,"data":"    \"weather_timestamp_strings_dropped_stdorToU_kept\",\n"}
+,{"stream_name":"stdout","time":31.82126408,"data":"    \"strict_ge_1d_lags_and_48h_embargo_verified\"\n"}
+,{"stream_name":"stdout","time":31.821269308,"data":"  ]\n"}
+,{"stream_name":"stdout","time":31.821273211,"data":"}\n"}
+,{"stream_name":"stdout","time":32.275651245,"data":"\n"}
+,{"stream_name":"stdout","time":32.275710608,"data":"=== LightGBM London Energy Ladder: target=100,000 (actual=100,000) ===\n"}
+,{"stream_name":"stdout","time":82.433225086,"data":"  seed=42 | s1_iter=209 s2_iter=232 | MAE=2.4303 RMSE=4.2150 WAPE=21.15% | PeakGridErr=3.33% | CRPS=1.60518 | cpu=14.4s\n"}
+,{"stream_name":"stdout","time":97.867003092,"data":"  seed=43 | s1_iter=214 s2_iter=238 | MAE=2.4371 RMSE=4.2080 WAPE=21.21% | PeakGridErr=3.34% | CRPS=— | cpu=14.8s\n"}
+,{"stream_name":"stdout","time":110.498825429,"data":"  seed=44 | s1_iter=199 s2_iter=221 | MAE=2.4244 RMSE=4.1936 WAPE=21.10% | PeakGridErr=3.24% | CRPS=— | cpu=12.0s\n"}
+,{"stream_name":"stdout","time":110.608393314,"data":"  [ENS3] n=100,000 | MAE=2.4282 RMSE=4.2020 WAPE=21.13% | PeakGridErr=3.31%\n"}
+,{"stream_name":"stdout","time":112.134824194,"data":"\n"}
+,{"stream_name":"stdout","time":112.134881629,"data":"=== LightGBM London Energy Ladder: target=500,000 (actual=500,000) ===\n"}
+,{"stream_name":"stdout","time":987.076048257,"data":"  seed=42 | s1_iter=778 s2_iter=864 | MAE=2.1530 RMSE=3.8648 WAPE=18.74% | PeakGridErr=4.56% | CRPS=1.51695 | cpu=177.1s\n"}
+,{"stream_name":"stdout","time":1159.605613593,"data":"  seed=43 | s1_iter=775 s2_iter=861 | MAE=2.1397 RMSE=3.8540 WAPE=18.62% | PeakGridErr=4.55% | CRPS=— | cpu=171.3s\n"}
+,{"stream_name":"stdout","time":1320.915749294,"data":"  seed=44 | s1_iter=728 s2_iter=809 | MAE=2.1521 RMSE=3.8987 WAPE=18.73% | PeakGridErr=4.96% | CRPS=— | cpu=160.1s\n"}
+,{"stream_name":"stdout","time":1321.026505196,"data":"  [ENS3] n=500,000 | MAE=2.1431 RMSE=3.8628 WAPE=18.65% | PeakGridErr=4.69%\n"}
+,{"stream_name":"stdout","time":1323.753481667,"data":"\n"}
+,{"stream_name":"stdout","time":1323.753549262,"data":"=== LightGBM London Energy Ladder: target=1,000,000 (actual=1,000,000) ===\n"}
+,{"stream_name":"stdout","time":2357.755698167,"data":"  seed=42 | s1_iter=597 s2_iter=663 | MAE=2.1103 RMSE=3.8405 WAPE=18.37% | PeakGridErr=5.31% | CRPS=1.52178 | cpu=217.6s\n"}
+,{"stream_name":"stdout","time":2518.482571335,"data":"  seed=43 | s1_iter=425 s2_iter=472 | MAE=2.1113 RMSE=3.8463 WAPE=18.38% | PeakGridErr=5.58% | CRPS=— | cpu=158.6s\n"}
+,{"stream_name":"stdout","time":2730.264463184,"data":"  seed=44 | s1_iter=581 s2_iter=646 | MAE=2.1061 RMSE=3.8257 WAPE=18.33% | PeakGridErr=5.57% | CRPS=— | cpu=209.5s\n"}
+,{"stream_name":"stdout","time":2730.380231744,"data":"  [ENS3] n=1,000,000 | MAE=2.1048 RMSE=3.8302 WAPE=18.32% | PeakGridErr=5.49%\n"}
+,{"stream_name":"stdout","time":2738.594506364,"data":"\n"}
+,{"stream_name":"stdout","time":2738.59457032,"data":"=== LightGBM London Energy Ladder: target=3,500,000 (actual=2,858,279) ===\n"}
+,{"stream_name":"stdout","time":5730.865107027,"data":"  seed=42 | s1_iter=771 s2_iter=857 | MAE=2.0365 RMSE=3.6218 WAPE=17.72% | PeakGridErr=3.39% | CRPS=1.42953 | cpu=630.1s\n"}
+,{"stream_name":"stdout","time":6287.548550041,"data":"  seed=43 | s1_iter=705 s2_iter=783 | MAE=2.0289 RMSE=3.5873 WAPE=17.66% | PeakGridErr=3.20% | CRPS=— | cpu=551.8s\n"}
+,{"stream_name":"stdout","time":6798.744047289,"data":"  seed=44 | s1_iter=611 s2_iter=679 | MAE=2.0347 RMSE=3.6137 WAPE=17.71% | PeakGridErr=3.28% | CRPS=— | cpu=506.8s\n"}
+,{"stream_name":"stdout","time":6798.852860486,"data":"  [ENS3] n=2,858,279 | MAE=2.0302 RMSE=3.5998 WAPE=17.67% | PeakGridErr=3.29%\n"}
+,{"stream_name":"stdout","time":6799.38382591,"data":"\n"}
+,{"stream_name":"stdout","time":6799.383882201,"data":"Phase A (London Energy Baselines) COMPLETE!\n"}
+,{"stream_name":"stderr","time":6803.618021714,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6803.618083565,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6804.084512744,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6804.084581141,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6805.294435344,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6807.055284075,"data":"[NbConvertApp] Writing 379005 bytes to __results__.html\n"}
+]

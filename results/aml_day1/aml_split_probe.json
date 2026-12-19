@@ -1,0 +1,22 @@
+{
+  "probe_run": "AML-V4-100K",
+  "est_single_quote_20k": 10000,
+  "actual_billed_delta_20k": 59016,
+  "billing_ratio": 5.902,
+  "split_2x_detected": true,
+  "selected_holdout_mode": "10k",
+  "server_timings": {
+    "fit": {
+      "elapsed_s": 28.431,
+      "queue_wait_s": 0.309,
+      "train_set_transform_s": 16.644,
+      "fit_s": 11.477
+    },
+    "predict": {
+      "test_set_transform_queue_wait_s": 0.238,
+      "test_set_transform_s": 5.161,
+      "predict_queue_wait_s": 0.0,
+      "predict_s": 7.571
+    }
+  }
+}

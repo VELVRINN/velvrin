@@ -1,0 +1,17 @@
+{
+  "id": "avioon/tabpfn4-aml-audit",
+  "title": "TabPFN4 AML Audit",
+  "code_file": "run_aml_audit.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [
+    "avioon/tabpfn-4-aml-baselines-duckdb-lightgbm"
+  ],
+  "model_sources": []
+}

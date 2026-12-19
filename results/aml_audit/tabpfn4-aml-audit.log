@@ -1,0 +1,63 @@
+[{"stream_name":"stdout","time":17.107769943,"data":"\n"}
+,{"stream_name":"stdout","time":17.1078246,"data":"=== AUDIT 1: SAVED MODELS RE-SCORED WITH FX-USD \u0026 USD-ONLY DOLLAR RECALL (10k HT) ===\n"}
+,{"stream_name":"stdout","time":17.1078297,"data":"  lgbm_stage2_ens3_100000    | PR-AUC=0.0351 | Raw$1%=0.034 | FX-USD$1%=0.062 | USD-only$1%=0.112 | FX-USD$5%=0.297\n"}
+,{"stream_name":"stdout","time":17.107832428,"data":"  lgbm_stage2_ens3_500000    | PR-AUC=0.1426 | Raw$1%=0.058 | FX-USD$1%=0.081 | USD-only$1%=0.133 | FX-USD$5%=0.669\n"}
+,{"stream_name":"stdout","time":17.107835148,"data":"  lgbm_stage2_ens3_1000000   | PR-AUC=0.1605 | Raw$1%=0.308 | FX-USD$1%=0.124 | USD-only$1%=0.017 | FX-USD$5%=0.685\n"}
+,{"stream_name":"stdout","time":17.107837705,"data":"  lgbm_stage2_ens3_4000000   | PR-AUC=0.1136 | Raw$1%=0.118 | FX-USD$1%=0.171 | USD-only$1%=0.288 | FX-USD$5%=0.830\n"}
+,{"stream_name":"stdout","time":24.197631446,"data":"\n"}
+,{"stream_name":"stdout","time":24.197679147,"data":"=== ACCOUNT CARDINALITY \u0026 COVERAGE GROWTH ===\n"}
+,{"stream_name":"stdout","time":24.197685925,"data":"[\n"}
+,{"stream_name":"stdout","time":24.197688943,"data":"  {\n"}
+,{"stream_name":"stdout","time":24.197691526,"data":"    \"train_rows\": 100000,\n"}
+,{"stream_name":"stdout","time":24.197694377,"data":"    \"train_positives\": 106,\n"}
+,{"stream_name":"stdout","time":24.197696937,"data":"    \"pos_rate\": 0.00106,\n"}
+,{"stream_name":"stdout","time":24.197699686,"data":"    \"unique_from_account\": 36361,\n"}
+,{"stream_name":"stdout","time":24.197702359,"data":"    \"unique_to_account\": 45688,\n"}
+,{"stream_name":"stdout","time":24.197704937,"data":"    \"test_from_acct_seen_pct\": 35.34,\n"}
+,{"stream_name":"stdout","time":24.197707423,"data":"    \"test_to_acct_seen_pct\": 23.23\n"}
+,{"stream_name":"stdout","time":24.1977102,"data":"  },\n"}
+,{"stream_name":"stdout","time":24.197712857,"data":"  {\n"}
+,{"stream_name":"stdout","time":24.197715216,"data":"    \"train_rows\": 500000,\n"}
+,{"stream_name":"stdout","time":24.197762519,"data":"    \"train_positives\": 551,\n"}
+,{"stream_name":"stdout","time":24.197765683,"data":"    \"pos_rate\": 0.001102,\n"}
+,{"stream_name":"stdout","time":24.197768176,"data":"    \"unique_from_account\": 120948,\n"}
+,{"stream_name":"stdout","time":24.197770675,"data":"    \"unique_to_account\": 181977,\n"}
+,{"stream_name":"stdout","time":24.197773406,"data":"    \"test_from_acct_seen_pct\": 80.89,\n"}
+,{"stream_name":"stdout","time":24.197775996,"data":"    \"test_to_acct_seen_pct\": 86.49\n"}
+,{"stream_name":"stdout","time":24.197778711,"data":"  },\n"}
+,{"stream_name":"stdout","time":24.19778104,"data":"  {\n"}
+,{"stream_name":"stdout","time":24.197783327,"data":"    \"train_rows\": 1000000,\n"}
+,{"stream_name":"stdout","time":24.197785985,"data":"    \"train_positives\": 1064,\n"}
+,{"stream_name":"stdout","time":24.197788741,"data":"    \"pos_rate\": 0.001064,\n"}
+,{"stream_name":"stdout","time":24.197791139,"data":"    \"unique_from_account\": 130247,\n"}
+,{"stream_name":"stdout","time":24.197793776,"data":"    \"unique_to_account\": 186006,\n"}
+,{"stream_name":"stdout","time":24.197796513,"data":"    \"test_from_acct_seen_pct\": 81.27,\n"}
+,{"stream_name":"stdout","time":24.197799002,"data":"    \"test_to_acct_seen_pct\": 86.89\n"}
+,{"stream_name":"stdout","time":24.19780145,"data":"  },\n"}
+,{"stream_name":"stdout","time":24.197803733,"data":"  {\n"}
+,{"stream_name":"stdout","time":24.197806102,"data":"    \"train_rows\": 4000000,\n"}
+,{"stream_name":"stdout","time":24.197808471,"data":"    \"train_positives\": 3556,\n"}
+,{"stream_name":"stdout","time":24.197827649,"data":"    \"pos_rate\": 0.000889,\n"}
+,{"stream_name":"stdout","time":24.197830668,"data":"    \"unique_from_account\": 441145,\n"}
+,{"stream_name":"stdout","time":24.197833126,"data":"    \"unique_to_account\": 380581,\n"}
+,{"stream_name":"stdout","time":24.197835554,"data":"    \"test_from_acct_seen_pct\": 98.62,\n"}
+,{"stream_name":"stdout","time":24.197838157,"data":"    \"test_to_acct_seen_pct\": 99.05\n"}
+,{"stream_name":"stdout","time":24.197840827,"data":"  }\n"}
+,{"stream_name":"stdout","time":24.197843467,"data":"]\n"}
+,{"stream_name":"stdout","time":162.859306538,"data":"[ABLATION] lgbm_4m_min200_cat32       s1_it=101 cpu=118.8s | 10k PR-AUC=0.1159 ROC=0.9564 Alerts@90=1219.7 FX$1%=0.011 USD$1%=0.017\n"}
+,{"stream_name":"stdout","time":270.600332242,"data":"[ABLATION] lgbm_4m_min200_cat128      s1_it= 93 cpu= 94.4s | 10k PR-AUC=0.0953 ROC=0.9499 Alerts@90=1304.9 FX$1%=0.106 USD$1%=0.012\n"}
+,{"stream_name":"stdout","time":373.364147564,"data":"[ABLATION] lgbm_4m_min50_cat128       s1_it= 85 cpu= 89.2s | 10k PR-AUC=0.0857 ROC=0.9501 Alerts@90=1331.1 FX$1%=0.089 USD$1%=0.013\n"}
+,{"stream_name":"stdout","time":481.91782092,"data":"[ABLATION] lgbm_4m_min200_freqenc     s1_it=101 cpu= 92.4s | 10k PR-AUC=0.1951 ROC=0.9674 Alerts@90=995.7 FX$1%=0.501 USD$1%=0.723\n"}
+,{"stream_name":"stdout","time":591.899041165,"data":"[ABLATION] lgbm_4m_min200_freqenc_s43 s1_it=112 cpu= 95.3s | 10k PR-AUC=0.1936 ROC=0.9668 Alerts@90=1039.4 FX$1%=0.339 USD$1%=0.722\n"}
+,{"stream_name":"stdout","time":698.136123256,"data":"[ABLATION] lgbm_4m_min200_freqenc_s44 s1_it=109 cpu= 91.6s | 10k PR-AUC=0.1870 ROC=0.9670 Alerts@90=1001.1 FX$1%=0.655 USD$1%=0.953\n"}
+,{"stream_name":"stdout","time":698.175059698,"data":"\n"}
+,{"stream_name":"stdout","time":698.175111988,"data":"[BEST 4M LGBM ENS3] lgbm_4m_min200_freqenc: {\"pr_auc\": 0.19352, \"roc_auc\": 0.96756, \"log_loss\": 0.00611, \"brier\": 0.00112, \"alerts_at_90_per_10k\": 986.94, \"raw_amt_rec_1pct\": 0.3051, \"raw_amt_rec_5pct\": 0.9759, \"fx_usd_rec_1pct\": 0.526, \"fx_usd_rec_5pct\": 0.9638, \"fx_usd_rec_90case\": 0.9946, \"usd_only_rec_1pct\": 0.7227, \"usd_only_rec_5pct\": 0.9957, \"usd_only_rec_90case\": 0.9977}\n"}
+,{"stream_name":"stdout","time":698.183549616,"data":"\n"}
+,{"stream_name":"stdout","time":698.183580183,"data":"AML ZERO-TOKEN GRANDMASTER AUDIT COMPLETE!\n"}
+,{"stream_name":"stderr","time":702.505375931,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":702.50541384,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":702.904035592,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":702.904071825,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":703.950697087,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":705.520857555,"data":"[NbConvertApp] Writing 353219 bytes to __results__.html\n"}
+]

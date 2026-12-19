@@ -1,0 +1,949 @@
+{
+  "n_boot": 1000,
+  "n_hour_blocks": 42,
+  "holdout": "Sep 9-10 10k Horvitz-Thompson case-control (859 positives, w_neg=75.1939)",
+  "models": {
+    "lgbm_raw_100k": {
+      "point": {
+        "pr_auc": 0.03514,
+        "roc_auc": 0.94396,
+        "log_loss": 0.00761,
+        "brier": 0.00123,
+        "alerts_at_90_per_10k": 1714.62055,
+        "case_recall_1pct": 0.26542,
+        "fx_usd_rec_1pct": 0.06232,
+        "usd_only_rec_1pct": 0.1118
+      },
+      "ci95": {
+        "pr_auc": [
+          0.02709,
+          0.08285
+        ],
+        "roc_auc": [
+          0.93557,
+          0.95085
+        ],
+        "log_loss": [
+          0.00662,
+          0.00899
+        ],
+        "brier": [
+          0.00105,
+          0.0015
+        ],
+        "alerts_at_90_per_10k": [
+          1095.04962,
+          2074.66886
+        ],
+        "case_recall_1pct": [
+          0.22167,
+          0.29426
+        ],
+        "fx_usd_rec_1pct": [
+          0.00407,
+          0.19333
+        ],
+        "usd_only_rec_1pct": [
+          0.00471,
+          0.46989
+        ]
+      }
+    },
+    "lgbm_raw_500k": {
+      "point": {
+        "pr_auc": 0.14263,
+        "roc_auc": 0.94839,
+        "log_loss": 0.00692,
+        "brier": 0.00115,
+        "alerts_at_90_per_10k": 1403.22763,
+        "case_recall_1pct": 0.36787,
+        "fx_usd_rec_1pct": 0.08049,
+        "usd_only_rec_1pct": 0.13279
+      },
+      "ci95": {
+        "pr_auc": [
+          0.11553,
+          0.18771
+        ],
+        "roc_auc": [
+          0.94087,
+          0.95496
+        ],
+        "log_loss": [
+          0.00596,
+          0.00824
+        ],
+        "brier": [
+          0.00098,
+          0.00139
+        ],
+        "alerts_at_90_per_10k": [
+          1184.89779,
+          1756.83488
+        ],
+        "case_recall_1pct": [
+          0.32532,
+          0.40137
+        ],
+        "fx_usd_rec_1pct": [
+          0.01587,
+          0.3897
+        ],
+        "usd_only_rec_1pct": [
+          0.01209,
+          0.5283
+        ]
+      }
+    },
+    "lgbm_raw_1m": {
+      "point": {
+        "pr_auc": 0.16053,
+        "roc_auc": 0.95342,
+        "log_loss": 0.00672,
+        "brier": 0.00114,
+        "alerts_at_90_per_10k": 1263.37396,
+        "case_recall_1pct": 0.38999,
+        "fx_usd_rec_1pct": 0.12416,
+        "usd_only_rec_1pct": 0.01655
+      },
+      "ci95": {
+        "pr_auc": [
+          0.13315,
+          0.2081
+        ],
+        "roc_auc": [
+          0.94741,
+          0.95905
+        ],
+        "log_loss": [
+          0.00582,
+          0.00796
+        ],
+        "brier": [
+          0.00097,
+          0.00139
+        ],
+        "alerts_at_90_per_10k": [
+          1077.28825,
+          1545.09884
+        ],
+        "case_recall_1pct": [
+          0.35388,
+          0.42325
+        ],
+        "fx_usd_rec_1pct": [
+          0.01172,
+          0.42398
+        ],
+        "usd_only_rec_1pct": [
+          0.00906,
+          0.10837
+        ]
+      }
+    },
+    "lgbm_raw_4m": {
+      "point": {
+        "pr_auc": 0.11361,
+        "roc_auc": 0.9574,
+        "log_loss": 0.0066,
+        "brier": 0.00119,
+        "alerts_at_90_per_10k": 1232.78098,
+        "case_recall_1pct": 0.42258,
+        "fx_usd_rec_1pct": 0.17105,
+        "usd_only_rec_1pct": 0.28794
+      },
+      "ci95": {
+        "pr_auc": [
+          0.07585,
+          0.21775
+        ],
+        "roc_auc": [
+          0.95273,
+          0.96164
+        ],
+        "log_loss": [
+          0.00569,
+          0.00797
+        ],
+        "brier": [
+          0.00098,
+          0.00152
+        ],
+        "alerts_at_90_per_10k": [
+          1106.73557,
+          1380.39779
+        ],
+        "case_recall_1pct": [
+          0.35784,
+          0.46667
+        ],
+        "fx_usd_rec_1pct": [
+          0.00977,
+          0.39847
+        ],
+        "usd_only_rec_1pct": [
+          0.00778,
+          0.68347
+        ]
+      }
+    },
+    "lgbm_eng_4m": {
+      "point": {
+        "pr_auc": 0.19352,
+        "roc_auc": 0.96756,
+        "log_loss": 0.00611,
+        "brier": 0.00112,
+        "alerts_at_90_per_10k": 986.94446,
+        "case_recall_1pct": 0.47148,
+        "fx_usd_rec_1pct": 0.52603,
+        "usd_only_rec_1pct": 0.72266
+      },
+      "ci95": {
+        "pr_auc": [
+          0.16152,
+          0.26196
+        ],
+        "roc_auc": [
+          0.96432,
+          0.97058
+        ],
+        "log_loss": [
+          0.00538,
+          0.00723
+        ],
+        "brier": [
+          0.00095,
+          0.00136
+        ],
+        "alerts_at_90_per_10k": [
+          862.82205,
+          1172.65182
+        ],
+        "case_recall_1pct": [
+          0.42483,
+          0.50661
+        ],
+        "fx_usd_rec_1pct": [
+          0.21924,
+          0.84306
+        ],
+        "usd_only_rec_1pct": [
+          0.31505,
+          0.97395
+        ]
+      }
+    },
+    "tabpfn35_100k": {
+      "point": {
+        "pr_auc": 0.15189,
+        "roc_auc": 0.96184,
+        "log_loss": 0.00649,
+        "brier": 0.00119,
+        "alerts_at_90_per_10k": 1379.19028,
+        "case_recall_1pct": 0.48428,
+        "fx_usd_rec_1pct": 0.17984,
+        "usd_only_rec_1pct": 0.29154
+      },
+      "ci95": {
+        "pr_auc": [
+          0.11323,
+          0.23601
+        ],
+        "roc_auc": [
+          0.95567,
+          0.96734
+        ],
+        "log_loss": [
+          0.00572,
+          0.00762
+        ],
+        "brier": [
+          0.00101,
+          0.00144
+        ],
+        "alerts_at_90_per_10k": [
+          945.10488,
+          1606.4284
+        ],
+        "case_recall_1pct": [
+          0.41872,
+          0.53763
+        ],
+        "fx_usd_rec_1pct": [
+          0.01282,
+          0.42017
+        ],
+        "usd_only_rec_1pct": [
+          0.01363,
+          0.7069
+        ]
+      }
+    },
+    "tabpfn35_500k": {
+      "point": {
+        "pr_auc": 0.31971,
+        "roc_auc": 0.97365,
+        "log_loss": 0.00547,
+        "brier": 0.00102,
+        "alerts_at_90_per_10k": 1005.51877,
+        "case_recall_1pct": 0.59604,
+        "fx_usd_rec_1pct": 0.39956,
+        "usd_only_rec_1pct": 0.52571
+      },
+      "ci95": {
+        "pr_auc": [
+          0.26879,
+          0.39435
+        ],
+        "roc_auc": [
+          0.96898,
+          0.97782
+        ],
+        "log_loss": [
+          0.00479,
+          0.00641
+        ],
+        "brier": [
+          0.00087,
+          0.00124
+        ],
+        "alerts_at_90_per_10k": [
+          780.39364,
+          1219.22666
+        ],
+        "case_recall_1pct": [
+          0.53511,
+          0.65826
+        ],
+        "fx_usd_rec_1pct": [
+          0.13258,
+          0.73902
+        ],
+        "usd_only_rec_1pct": [
+          0.06301,
+          0.91305
+        ]
+      }
+    },
+    "tabpfn35_1m": {
+      "point": {
+        "pr_auc": 0.43674,
+        "roc_auc": 0.97753,
+        "log_loss": 0.00498,
+        "brier": 0.00095,
+        "alerts_at_90_per_10k": 842.72037,
+        "case_recall_1pct": 0.64144,
+        "fx_usd_rec_1pct": 0.5624,
+        "usd_only_rec_1pct": 0.52844
+      },
+      "ci95": {
+        "pr_auc": [
+          0.37854,
+          0.50475
+        ],
+        "roc_auc": [
+          0.97355,
+          0.98102
+        ],
+        "log_loss": [
+          0.00438,
+          0.00581
+        ],
+        "brier": [
+          0.00081,
+          0.00114
+        ],
+        "alerts_at_90_per_10k": [
+          605.7854,
+          1070.22706
+        ],
+        "case_recall_1pct": [
+          0.58982,
+          0.69078
+        ],
+        "fx_usd_rec_1pct": [
+          0.24145,
+          0.85825
+        ],
+        "usd_only_rec_1pct": [
+          0.06849,
+          0.91459
+        ]
+      }
+    },
+    "tabpfn4_100k": {
+      "point": {
+        "pr_auc": 0.28029,
+        "roc_auc": 0.96452,
+        "log_loss": 0.00585,
+        "brier": 0.001,
+        "alerts_at_90_per_10k": 1101.66817,
+        "case_recall_1pct": 0.39697,
+        "fx_usd_rec_1pct": 0.41272,
+        "usd_only_rec_1pct": 0.51518
+      },
+      "ci95": {
+        "pr_auc": [
+          0.24712,
+          0.32598
+        ],
+        "roc_auc": [
+          0.96037,
+          0.96871
+        ],
+        "log_loss": [
+          0.00513,
+          0.00684
+        ],
+        "brier": [
+          0.00084,
+          0.00122
+        ],
+        "alerts_at_90_per_10k": [
+          876.62296,
+          1227.02589
+        ],
+        "case_recall_1pct": [
+          0.35792,
+          0.44421
+        ],
+        "fx_usd_rec_1pct": [
+          0.12471,
+          0.72087
+        ],
+        "usd_only_rec_1pct": [
+          0.03359,
+          0.89427
+        ]
+      }
+    },
+    "tabpfn4_500k": {
+      "point": {
+        "pr_auc": 0.47158,
+        "roc_auc": 0.97621,
+        "log_loss": 0.00471,
+        "brier": 0.00083,
+        "alerts_at_90_per_10k": 907.18416,
+        "case_recall_1pct": 0.63329,
+        "fx_usd_rec_1pct": 0.61329,
+        "usd_only_rec_1pct": 0.52615
+      },
+      "ci95": {
+        "pr_auc": [
+          0.42288,
+          0.52335
+        ],
+        "roc_auc": [
+          0.97169,
+          0.9803
+        ],
+        "log_loss": [
+          0.00415,
+          0.00546
+        ],
+        "brier": [
+          0.00071,
+          0.001
+        ],
+        "alerts_at_90_per_10k": [
+          591.19955,
+          1137.79081
+        ],
+        "case_recall_1pct": [
+          0.57828,
+          0.67419
+        ],
+        "fx_usd_rec_1pct": [
+          0.3255,
+          0.94279
+        ],
+        "usd_only_rec_1pct": [
+          0.11429,
+          0.95443
+        ]
+      }
+    },
+    "tabpfn4_1m": {
+      "point": {
+        "pr_auc": 0.53429,
+        "roc_auc": 0.97949,
+        "log_loss": 0.00421,
+        "brier": 0.00073,
+        "alerts_at_90_per_10k": 740.01533,
+        "case_recall_1pct": 0.64726,
+        "fx_usd_rec_1pct": 0.99218,
+        "usd_only_rec_1pct": 0.99392
+      },
+      "ci95": {
+        "pr_auc": [
+          0.48213,
+          0.58909
+        ],
+        "roc_auc": [
+          0.97536,
+          0.98305
+        ],
+        "log_loss": [
+          0.00374,
+          0.00485
+        ],
+        "brier": [
+          0.00063,
+          0.00088
+        ],
+        "alerts_at_90_per_10k": [
+          520.00101,
+          996.93929
+        ],
+        "case_recall_1pct": [
+          0.59603,
+          0.6916
+        ],
+        "fx_usd_rec_1pct": [
+          0.93349,
+          0.99666
+        ],
+        "usd_only_rec_1pct": [
+          0.82211,
+          0.99627
+        ]
+      }
+    },
+    "tabpfn4_s1m_fraud_raw": {
+      "point": {
+        "pr_auc": 0.54656,
+        "roc_auc": 0.98592,
+        "log_loss": 0.00502,
+        "brier": 0.00079,
+        "alerts_at_90_per_10k": 482.16014,
+        "case_recall_1pct": 0.68219,
+        "fx_usd_rec_1pct": 0.98155,
+        "usd_only_rec_1pct": 0.95701
+      },
+      "ci95": {
+        "pr_auc": [
+          0.46207,
+          0.64359
+        ],
+        "roc_auc": [
+          0.98304,
+          0.98864
+        ],
+        "log_loss": [
+          0.00421,
+          0.00612
+        ],
+        "brier": [
+          0.00062,
+          0.00104
+        ],
+        "alerts_at_90_per_10k": [
+          327.33152,
+          613.57145
+        ],
+        "case_recall_1pct": [
+          0.62658,
+          0.73154
+        ],
+        "fx_usd_rec_1pct": [
+          0.95912,
+          0.99457
+        ],
+        "usd_only_rec_1pct": [
+          0.83759,
+          0.99455
+        ]
+      }
+    },
+    "tabpfn4_s1m_fraud_cal": {
+      "point": {
+        "pr_auc": 0.54656,
+        "roc_auc": 0.98592,
+        "log_loss": 0.00397,
+        "brier": 0.00078,
+        "alerts_at_90_per_10k": 482.16014,
+        "case_recall_1pct": 0.68219,
+        "fx_usd_rec_1pct": 0.98155,
+        "usd_only_rec_1pct": 0.95701
+      },
+      "ci95": {
+        "pr_auc": [
+          0.46207,
+          0.64359
+        ],
+        "roc_auc": [
+          0.98304,
+          0.98864
+        ],
+        "log_loss": [
+          0.00341,
+          0.00469
+        ],
+        "brier": [
+          0.00064,
+          0.00098
+        ],
+        "alerts_at_90_per_10k": [
+          327.33152,
+          613.57145
+        ],
+        "case_recall_1pct": [
+          0.62658,
+          0.73154
+        ],
+        "fx_usd_rec_1pct": [
+          0.95912,
+          0.99457
+        ],
+        "usd_only_rec_1pct": [
+          0.83759,
+          0.99455
+        ]
+      }
+    },
+    "tabpfn4_4m": {
+      "point": {
+        "pr_auc": 0.63645,
+        "roc_auc": 0.98729,
+        "log_loss": 0.00338,
+        "brier": 0.00059,
+        "alerts_at_90_per_10k": 447.19672,
+        "case_recall_1pct": 0.71246,
+        "fx_usd_rec_1pct": 0.99238,
+        "usd_only_rec_1pct": 0.99307
+      },
+      "ci95": {
+        "pr_auc": [
+          0.58025,
+          0.68627
+        ],
+        "roc_auc": [
+          0.98439,
+          0.9898
+        ],
+        "log_loss": [
+          0.00296,
+          0.00397
+        ],
+        "brier": [
+          0.00051,
+          0.00069
+        ],
+        "alerts_at_90_per_10k": [
+          286.48464,
+          604.10824
+        ],
+        "case_recall_1pct": [
+          0.66135,
+          0.7634
+        ],
+        "fx_usd_rec_1pct": [
+          0.98285,
+          0.99727
+        ],
+        "usd_only_rec_1pct": [
+          0.97475,
+          0.99747
+        ]
+      }
+    }
+  },
+  "paired_comparisons": [
+    {
+      "pair": "TabPFN-4 (4M) vs TabPFN-4 (1M)",
+      "model_a": "tabpfn4_4m",
+      "model_b": "tabpfn4_1m",
+      "deltas": {
+        "pr_auc": {
+          "delta_point": 0.10216,
+          "ci95": [
+            0.0712,
+            0.12905
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "log_loss": {
+          "delta_point": -0.00083,
+          "ci95": [
+            -0.001,
+            -0.00069
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "alerts_at_90_per_10k": {
+          "delta_point": -292.81861,
+          "ci95": [
+            -433.92363,
+            -192.14925
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "case_recall_1pct": {
+          "delta_point": 0.06519,
+          "ci95": [
+            0.04232,
+            0.09785
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        }
+      }
+    },
+    {
+      "pair": "TabPFN-4 (4M) vs Smart-1M Fraud-Retained (Cal)",
+      "model_a": "tabpfn4_4m",
+      "model_b": "tabpfn4_s1m_fraud_cal",
+      "deltas": {
+        "pr_auc": {
+          "delta_point": 0.0899,
+          "ci95": [
+            0.01693,
+            0.17049
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "log_loss": {
+          "delta_point": -0.00059,
+          "ci95": [
+            -0.00107,
+            -0.0003
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "alerts_at_90_per_10k": {
+          "delta_point": -34.96342,
+          "ci95": [
+            -75.84412,
+            20.57369
+          ],
+          "p_value_two_sided": 0.17383,
+          "boot_win_rate_pct": 91.4
+        },
+        "case_recall_1pct": {
+          "delta_point": 0.03027,
+          "ci95": [
+            0.01239,
+            0.05435
+          ],
+          "p_value_two_sided": 0.00999,
+          "boot_win_rate_pct": 99.6
+        }
+      }
+    },
+    {
+      "pair": "Smart-1M Fraud-Retained (Cal) vs Most-Recent 1M",
+      "model_a": "tabpfn4_s1m_fraud_cal",
+      "model_b": "tabpfn4_1m",
+      "deltas": {
+        "pr_auc": {
+          "delta_point": 0.01227,
+          "ci95": [
+            -0.07747,
+            0.09711
+          ],
+          "p_value_two_sided": 0.72527,
+          "boot_win_rate_pct": 63.8
+        },
+        "log_loss": {
+          "delta_point": -0.00024,
+          "ci95": [
+            -0.00054,
+            0.00024
+          ],
+          "p_value_two_sided": 0.27572,
+          "boot_win_rate_pct": 86.3
+        },
+        "alerts_at_90_per_10k": {
+          "delta_point": -257.85519,
+          "ci95": [
+            -423.85778,
+            -149.92999
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "case_recall_1pct": {
+          "delta_point": 0.03492,
+          "ci95": [
+            0.00851,
+            0.06615
+          ],
+          "p_value_two_sided": 0.01598,
+          "boot_win_rate_pct": 99.3
+        }
+      }
+    },
+    {
+      "pair": "TabPFN-4 (4M) vs TabPFN-3.5 (1M ceiling)",
+      "model_a": "tabpfn4_4m",
+      "model_b": "tabpfn35_1m",
+      "deltas": {
+        "pr_auc": {
+          "delta_point": 0.19972,
+          "ci95": [
+            0.15784,
+            0.2378
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "log_loss": {
+          "delta_point": -0.0016,
+          "ci95": [
+            -0.00198,
+            -0.00132
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "alerts_at_90_per_10k": {
+          "delta_point": -395.52364,
+          "ci95": [
+            -555.6924,
+            -259.6311
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "case_recall_1pct": {
+          "delta_point": 0.07101,
+          "ci95": [
+            0.04417,
+            0.10247
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        }
+      }
+    },
+    {
+      "pair": "TabPFN-4 (4M) vs LightGBM Engineered (4M)",
+      "model_a": "tabpfn4_4m",
+      "model_b": "lgbm_eng_4m",
+      "deltas": {
+        "pr_auc": {
+          "delta_point": 0.44293,
+          "ci95": [
+            0.38384,
+            0.48184
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "log_loss": {
+          "delta_point": -0.00273,
+          "ci95": [
+            -0.00337,
+            -0.00225
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "alerts_at_90_per_10k": {
+          "delta_point": -539.74773,
+          "ci95": [
+            -726.91826,
+            -422.7801
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "case_recall_1pct": {
+          "delta_point": 0.24098,
+          "ci95": [
+            0.19553,
+            0.29746
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        }
+      }
+    },
+    {
+      "pair": "TabPFN-4 (1M) vs TabPFN-3.5 (1M)",
+      "model_a": "tabpfn4_1m",
+      "model_b": "tabpfn35_1m",
+      "deltas": {
+        "pr_auc": {
+          "delta_point": 0.09755,
+          "ci95": [
+            0.06324,
+            0.12859
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "log_loss": {
+          "delta_point": -0.00077,
+          "ci95": [
+            -0.00102,
+            -0.00057
+          ],
+          "p_value_two_sided": 0.002,
+          "boot_win_rate_pct": 100.0
+        },
+        "alerts_at_90_per_10k": {
+          "delta_point": -102.70503,
+          "ci95": [
+            -225.16716,
+            6.85095
+          ],
+          "p_value_two_sided": 0.05594,
+          "boot_win_rate_pct": 97.3
+        },
+        "case_recall_1pct": {
+          "delta_point": 0.00582,
+          "ci95": [
+            -0.02901,
+            0.03732
+          ],
+          "p_value_two_sided": 0.84915,
+          "boot_win_rate_pct": 57.6
+        }
+      }
+    }
+  ],
+  "value_vs_case_diagnostic": {
+    "lgbm_eng_4m": {
+      "caught_cases_at_1pct": 405,
+      "total_cases": 859,
+      "case_recall_1pct": 0.4715,
+      "median_fx_usd_caught": 10339.0,
+      "mean_fx_usd_caught": 473888.3,
+      "median_fx_usd_missed": 3170.7,
+      "mean_fx_usd_missed": 380896.7
+    },
+    "tabpfn35_1m": {
+      "caught_cases_at_1pct": 551,
+      "total_cases": 859,
+      "case_recall_1pct": 0.6414,
+      "median_fx_usd_caught": 9719.5,
+      "mean_fx_usd_caught": 372403.7,
+      "median_fx_usd_missed": 2046.1,
+      "mean_fx_usd_missed": 518368.3
+    },
+    "tabpfn4_1m": {
+      "caught_cases_at_1pct": 556,
+      "total_cases": 859,
+      "case_recall_1pct": 0.6473,
+      "median_fx_usd_caught": 9874.7,
+      "mean_fx_usd_caught": 651074.7,
+      "median_fx_usd_missed": 2246.1,
+      "mean_fx_usd_missed": 9420.1
+    },
+    "tabpfn4_4m": {
+      "caught_cases_at_1pct": 612,
+      "total_cases": 859,
+      "case_recall_1pct": 0.7125,
+      "median_fx_usd_caught": 9227.8,
+      "mean_fx_usd_caught": 591622.9,
+      "median_fx_usd_missed": 2240.5,
+      "mean_fx_usd_missed": 11249.7
+    }
+  }
+}

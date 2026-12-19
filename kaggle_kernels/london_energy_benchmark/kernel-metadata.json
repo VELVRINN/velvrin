@@ -1,0 +1,18 @@
+{
+  "id": "avioon/tabpfn4-london-energy-day1",
+  "title": "TabPFN4 London Energy Day1",
+  "code_file": "run_london_energy_day1.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "jeanmidev/smart-meters-in-london",
+    "avioon/tabpfn4-private-token"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

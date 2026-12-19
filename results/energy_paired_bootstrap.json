@@ -1,0 +1,822 @@
+{
+  "bootstrap": {
+    "n_boot": 1000,
+    "n_day_clusters": 119,
+    "holdout": "Nov 2013 \u2013 Feb 2014 date-stratified 20k unseen winter panel (119 days)",
+    "quantiles": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "models": {
+      "lgbm_100k": {
+        "point": {
+          "mae": 2.42818,
+          "rmse": 4.20198,
+          "wape_pct": 21.13293,
+          "mean_pinball": 0.80259,
+          "crps_approx": 1.60518
+        },
+        "ci95": {
+          "mae": [
+            2.37007,
+            2.48872
+          ],
+          "rmse": [
+            4.04217,
+            4.38363
+          ],
+          "wape_pct": [
+            20.68105,
+            21.62036
+          ],
+          "mean_pinball": [
+            0.78181,
+            0.82417
+          ],
+          "crps_approx": [
+            1.56362,
+            1.64834
+          ]
+        }
+      },
+      "lgbm_500k": {
+        "point": {
+          "mae": 2.14308,
+          "rmse": 3.86279,
+          "wape_pct": 18.65162,
+          "mean_pinball": 0.75848,
+          "crps_approx": 1.51695
+        },
+        "ci95": {
+          "mae": [
+            2.08223,
+            2.20656
+          ],
+          "rmse": [
+            3.68716,
+            4.05019
+          ],
+          "wape_pct": [
+            18.26159,
+            19.03697
+          ],
+          "mean_pinball": [
+            0.73557,
+            0.78265
+          ],
+          "crps_approx": [
+            1.47115,
+            1.56531
+          ]
+        }
+      },
+      "lgbm_1m": {
+        "point": {
+          "mae": 2.10482,
+          "rmse": 3.83025,
+          "wape_pct": 18.31863,
+          "mean_pinball": 0.76089,
+          "crps_approx": 1.52178
+        },
+        "ci95": {
+          "mae": [
+            2.0424,
+            2.16953
+          ],
+          "rmse": [
+            3.64306,
+            4.04207
+          ],
+          "wape_pct": [
+            17.89612,
+            18.73715
+          ],
+          "mean_pinball": [
+            0.73696,
+            0.78712
+          ],
+          "crps_approx": [
+            1.47392,
+            1.57424
+          ]
+        }
+      },
+      "lgbm_2.86m": {
+        "point": {
+          "mae": 2.03017,
+          "rmse": 3.59978,
+          "wape_pct": 17.66901,
+          "mean_pinball": 0.71476,
+          "crps_approx": 1.42953
+        },
+        "ci95": {
+          "mae": [
+            1.97224,
+            2.09137
+          ],
+          "rmse": [
+            3.42573,
+            3.80299
+          ],
+          "wape_pct": [
+            17.27378,
+            18.07653
+          ],
+          "mean_pinball": [
+            0.69373,
+            0.73692
+          ],
+          "crps_approx": [
+            1.38745,
+            1.47384
+          ]
+        }
+      },
+      "tabpfn35_100k": {
+        "point": {
+          "mae": 2.17967,
+          "rmse": 3.70423,
+          "wape_pct": 18.97008,
+          "mean_pinball": 0.7461,
+          "crps_approx": 1.49219
+        },
+        "ci95": {
+          "mae": [
+            2.12369,
+            2.23752
+          ],
+          "rmse": [
+            3.58162,
+            3.82823
+          ],
+          "wape_pct": [
+            18.5257,
+            19.43633
+          ],
+          "mean_pinball": [
+            0.72628,
+            0.76759
+          ],
+          "crps_approx": [
+            1.45255,
+            1.53518
+          ]
+        }
+      },
+      "tabpfn35_500k": {
+        "point": {
+          "mae": 2.11606,
+          "rmse": 3.62129,
+          "wape_pct": 18.41646,
+          "mean_pinball": 0.72743,
+          "crps_approx": 1.45486
+        },
+        "ci95": {
+          "mae": [
+            2.06346,
+            2.17242
+          ],
+          "rmse": [
+            3.49949,
+            3.74625
+          ],
+          "wape_pct": [
+            17.99301,
+            18.8526
+          ],
+          "mean_pinball": [
+            0.70796,
+            0.7489
+          ],
+          "crps_approx": [
+            1.41593,
+            1.49779
+          ]
+        }
+      },
+      "tabpfn35_1m": {
+        "point": {
+          "mae": 2.0097,
+          "rmse": 3.46056,
+          "wape_pct": 17.49087,
+          "mean_pinball": 0.71417,
+          "crps_approx": 1.42833
+        },
+        "ci95": {
+          "mae": [
+            1.95018,
+            2.07202
+          ],
+          "rmse": [
+            3.33407,
+            3.58989
+          ],
+          "wape_pct": [
+            17.06498,
+            17.90503
+          ],
+          "mean_pinball": [
+            0.69331,
+            0.73678
+          ],
+          "crps_approx": [
+            1.38663,
+            1.47355
+          ]
+        }
+      },
+      "tabpfn4_100k": {
+        "point": {
+          "mae": 2.18248,
+          "rmse": 3.62245,
+          "wape_pct": 18.99454,
+          "mean_pinball": 0.73991,
+          "crps_approx": 1.47982
+        },
+        "ci95": {
+          "mae": [
+            2.12643,
+            2.24078
+          ],
+          "rmse": [
+            3.50399,
+            3.7486
+          ],
+          "wape_pct": [
+            18.52626,
+            19.48508
+          ],
+          "mean_pinball": [
+            0.72059,
+            0.76085
+          ],
+          "crps_approx": [
+            1.44119,
+            1.5217
+          ]
+        }
+      },
+      "tabpfn4_500k": {
+        "point": {
+          "mae": 2.04264,
+          "rmse": 3.45591,
+          "wape_pct": 17.77751,
+          "mean_pinball": 0.71027,
+          "crps_approx": 1.42054
+        },
+        "ci95": {
+          "mae": [
+            1.98483,
+            2.10616
+          ],
+          "rmse": [
+            3.33003,
+            3.57947
+          ],
+          "wape_pct": [
+            17.33277,
+            18.23254
+          ],
+          "mean_pinball": [
+            0.68997,
+            0.73293
+          ],
+          "crps_approx": [
+            1.37994,
+            1.46587
+          ]
+        }
+      },
+      "tabpfn4_1m": {
+        "point": {
+          "mae": 1.99074,
+          "rmse": 3.42473,
+          "wape_pct": 17.32579,
+          "mean_pinball": 0.70291,
+          "crps_approx": 1.40582
+        },
+        "ci95": {
+          "mae": [
+            1.93118,
+            2.05411
+          ],
+          "rmse": [
+            3.29241,
+            3.55535
+          ],
+          "wape_pct": [
+            16.8971,
+            17.76907
+          ],
+          "mean_pinball": [
+            0.68155,
+            0.72611
+          ],
+          "crps_approx": [
+            1.36309,
+            1.45223
+          ]
+        }
+      },
+      "tabpfn4_2.86m": {
+        "point": {
+          "mae": 1.96999,
+          "rmse": 3.38971,
+          "wape_pct": 17.14521,
+          "mean_pinball": 0.69301,
+          "crps_approx": 1.38601
+        },
+        "ci95": {
+          "mae": [
+            1.91339,
+            2.02803
+          ],
+          "rmse": [
+            3.26244,
+            3.51252
+          ],
+          "wape_pct": [
+            16.73047,
+            17.5877
+          ],
+          "mean_pinball": [
+            0.67309,
+            0.71416
+          ],
+          "crps_approx": [
+            1.34619,
+            1.42832
+          ]
+        }
+      }
+    },
+    "paired_comparisons": [
+      {
+        "pair": "TabPFN-4 (2.86M) vs TabPFN-4 (1M)",
+        "model_a": "tabpfn4_2.86m",
+        "model_b": "tabpfn4_1m",
+        "deltas": {
+          "mae": {
+            "delta_point": -0.02075,
+            "ci95": [
+              -0.02975,
+              -0.01205
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "rmse": {
+            "delta_point": -0.03501,
+            "ci95": [
+              -0.0639,
+              -0.00647
+            ],
+            "p_value_two_sided": 0.02398,
+            "boot_win_rate_pct": 98.9
+          },
+          "wape_pct": {
+            "delta_point": -0.18058,
+            "ci95": [
+              -0.25867,
+              -0.1046
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "mean_pinball": {
+            "delta_point": -0.0099,
+            "ci95": [
+              -0.01336,
+              -0.00696
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "crps_approx": {
+            "delta_point": -0.01981,
+            "ci95": [
+              -0.02673,
+              -0.01393
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          }
+        }
+      },
+      {
+        "pair": "TabPFN-4 (2.86M) vs TabPFN-3.5 (1M ceiling)",
+        "model_a": "tabpfn4_2.86m",
+        "model_b": "tabpfn35_1m",
+        "deltas": {
+          "mae": {
+            "delta_point": -0.03972,
+            "ci95": [
+              -0.05327,
+              -0.02752
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "rmse": {
+            "delta_point": -0.07085,
+            "ci95": [
+              -0.11189,
+              -0.02916
+            ],
+            "p_value_two_sided": 0.004,
+            "boot_win_rate_pct": 99.9
+          },
+          "wape_pct": {
+            "delta_point": -0.34566,
+            "ci95": [
+              -0.46115,
+              -0.24049
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "mean_pinball": {
+            "delta_point": -0.02116,
+            "ci95": [
+              -0.02579,
+              -0.01716
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "crps_approx": {
+            "delta_point": -0.04232,
+            "ci95": [
+              -0.05158,
+              -0.03433
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          }
+        }
+      },
+      {
+        "pair": "TabPFN-4 (2.86M) vs LightGBM (2.86M)",
+        "model_a": "tabpfn4_2.86m",
+        "model_b": "lgbm_2.86m",
+        "deltas": {
+          "mae": {
+            "delta_point": -0.06019,
+            "ci95": [
+              -0.07935,
+              -0.04352
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "rmse": {
+            "delta_point": -0.21006,
+            "ci95": [
+              -0.36523,
+              -0.08989
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "wape_pct": {
+            "delta_point": -0.52381,
+            "ci95": [
+              -0.68576,
+              -0.38102
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "mean_pinball": {
+            "delta_point": -0.02176,
+            "ci95": [
+              -0.03082,
+              -0.01462
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "crps_approx": {
+            "delta_point": -0.04352,
+            "ci95": [
+              -0.06164,
+              -0.02924
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          }
+        }
+      },
+      {
+        "pair": "TabPFN-4 (1M) vs TabPFN-3.5 (1M ceiling)",
+        "model_a": "tabpfn4_1m",
+        "model_b": "tabpfn35_1m",
+        "deltas": {
+          "mae": {
+            "delta_point": -0.01897,
+            "ci95": [
+              -0.03182,
+              -0.00812
+            ],
+            "p_value_two_sided": 0.004,
+            "boot_win_rate_pct": 99.9
+          },
+          "rmse": {
+            "delta_point": -0.03584,
+            "ci95": [
+              -0.06473,
+              -0.00688
+            ],
+            "p_value_two_sided": 0.01998,
+            "boot_win_rate_pct": 99.1
+          },
+          "wape_pct": {
+            "delta_point": -0.16508,
+            "ci95": [
+              -0.27491,
+              -0.06999
+            ],
+            "p_value_two_sided": 0.004,
+            "boot_win_rate_pct": 99.9
+          },
+          "mean_pinball": {
+            "delta_point": -0.01126,
+            "ci95": [
+              -0.01487,
+              -0.00803
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "crps_approx": {
+            "delta_point": -0.02251,
+            "ci95": [
+              -0.02974,
+              -0.01607
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          }
+        }
+      },
+      {
+        "pair": "TabPFN-4 (1M) vs LightGBM (2.86M)",
+        "model_a": "tabpfn4_1m",
+        "model_b": "lgbm_2.86m",
+        "deltas": {
+          "mae": {
+            "delta_point": -0.03944,
+            "ci95": [
+              -0.05795,
+              -0.02268
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "rmse": {
+            "delta_point": -0.17505,
+            "ci95": [
+              -0.32419,
+              -0.05356
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "wape_pct": {
+            "delta_point": -0.34323,
+            "ci95": [
+              -0.50178,
+              -0.19819
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "mean_pinball": {
+            "delta_point": -0.01186,
+            "ci95": [
+              -0.02028,
+              -0.00529
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          },
+          "crps_approx": {
+            "delta_point": -0.02371,
+            "ci95": [
+              -0.04055,
+              -0.01059
+            ],
+            "p_value_two_sided": 0.002,
+            "boot_win_rate_pct": 100.0
+          }
+        }
+      }
+    ]
+  },
+  "cold_snap_audit": {
+    "n_days_total": 119,
+    "n_days_sub_5c": 66,
+    "coldest_decile_temp_min_c_cutoff": 2.034,
+    "n_days_coldest_decile": 12,
+    "winter_20k_daily_aggregate_errors": {
+      "lgbm_100k": {
+        "all_119_days_ape_pct": 8.964,
+        "all_119_days_bias_pct": 8.218,
+        "sub_5c_66_days_ape_pct": 9.014,
+        "sub_5c_66_days_bias_pct": 8.447,
+        "coldest_decile_12_days_ape_pct": 6.611,
+        "coldest_decile_12_days_bias_pct": 6.557
+      },
+      "lgbm_500k": {
+        "all_119_days_ape_pct": 3.087,
+        "all_119_days_bias_pct": -0.433,
+        "sub_5c_66_days_ape_pct": 3.002,
+        "sub_5c_66_days_bias_pct": -0.951,
+        "coldest_decile_12_days_ape_pct": 3.222,
+        "coldest_decile_12_days_bias_pct": -2.306
+      },
+      "lgbm_1m": {
+        "all_119_days_ape_pct": 3.571,
+        "all_119_days_bias_pct": -1.966,
+        "sub_5c_66_days_ape_pct": 3.612,
+        "sub_5c_66_days_bias_pct": -2.256,
+        "coldest_decile_12_days_ape_pct": 4.486,
+        "coldest_decile_12_days_bias_pct": -3.398
+      },
+      "lgbm_2.86m": {
+        "all_119_days_ape_pct": 2.586,
+        "all_119_days_bias_pct": -0.723,
+        "sub_5c_66_days_ape_pct": 2.566,
+        "sub_5c_66_days_bias_pct": -0.524,
+        "coldest_decile_12_days_ape_pct": 2.721,
+        "coldest_decile_12_days_bias_pct": -0.987
+      },
+      "tabpfn35_100k": {
+        "all_119_days_ape_pct": 5.571,
+        "all_119_days_bias_pct": 4.426,
+        "sub_5c_66_days_ape_pct": 5.539,
+        "sub_5c_66_days_bias_pct": 4.398,
+        "coldest_decile_12_days_ape_pct": 4.269,
+        "coldest_decile_12_days_bias_pct": 3.731
+      },
+      "tabpfn35_500k": {
+        "all_119_days_ape_pct": 4.843,
+        "all_119_days_bias_pct": 3.53,
+        "sub_5c_66_days_ape_pct": 4.694,
+        "sub_5c_66_days_bias_pct": 3.309,
+        "coldest_decile_12_days_ape_pct": 3.182,
+        "coldest_decile_12_days_bias_pct": 2.329
+      },
+      "tabpfn35_1m": {
+        "all_119_days_ape_pct": 3.055,
+        "all_119_days_bias_pct": -1.269,
+        "sub_5c_66_days_ape_pct": 3.183,
+        "sub_5c_66_days_bias_pct": -1.818,
+        "coldest_decile_12_days_ape_pct": 3.433,
+        "coldest_decile_12_days_bias_pct": -3.152
+      },
+      "tabpfn4_100k": {
+        "all_119_days_ape_pct": 6.173,
+        "all_119_days_bias_pct": 4.949,
+        "sub_5c_66_days_ape_pct": 6.205,
+        "sub_5c_66_days_bias_pct": 4.945,
+        "coldest_decile_12_days_ape_pct": 5.13,
+        "coldest_decile_12_days_bias_pct": 4.325
+      },
+      "tabpfn4_500k": {
+        "all_119_days_ape_pct": 3.777,
+        "all_119_days_bias_pct": 2.443,
+        "sub_5c_66_days_ape_pct": 3.663,
+        "sub_5c_66_days_bias_pct": 2.078,
+        "coldest_decile_12_days_ape_pct": 2.632,
+        "coldest_decile_12_days_bias_pct": 1.296
+      },
+      "tabpfn4_1m": {
+        "all_119_days_ape_pct": 2.767,
+        "all_119_days_bias_pct": -0.632,
+        "sub_5c_66_days_ape_pct": 2.952,
+        "sub_5c_66_days_bias_pct": -1.115,
+        "coldest_decile_12_days_ape_pct": 3.076,
+        "coldest_decile_12_days_bias_pct": -1.666
+      },
+      "tabpfn4_2.86m": {
+        "all_119_days_ape_pct": 2.563,
+        "all_119_days_bias_pct": -0.796,
+        "sub_5c_66_days_ape_pct": 2.489,
+        "sub_5c_66_days_bias_pct": -0.703,
+        "coldest_decile_12_days_ape_pct": 2.136,
+        "coldest_decile_12_days_bias_pct": -0.682
+      }
+    },
+    "full_grid_3_coldest_days_15310_rows": {
+      "lgbm_100k": {
+        "mean_abs_pct_err": 3.306,
+        "bias_pct": 2.36,
+        "per_day": {
+          "2013-11-19": {
+            "actual_kwh": 56913.1,
+            "pred_kwh": 59997.4,
+            "abs_pct_err": 5.419
+          },
+          "2013-11-20": {
+            "actual_kwh": 60990.7,
+            "pred_kwh": 60173.9,
+            "abs_pct_err": 1.339
+          },
+          "2014-01-12": {
+            "actual_kwh": 64434.2,
+            "pred_kwh": 66469.9,
+            "abs_pct_err": 3.159
+          }
+        }
+      },
+      "lgbm_500k": {
+        "mean_abs_pct_err": 4.687,
+        "bias_pct": -4.79,
+        "per_day": {
+          "2013-11-19": {
+            "actual_kwh": 56913.1,
+            "pred_kwh": 56337.4,
+            "abs_pct_err": 1.012
+          },
+          "2013-11-20": {
+            "actual_kwh": 60990.7,
+            "pred_kwh": 56562.3,
+            "abs_pct_err": 7.261
+          },
+          "2014-01-12": {
+            "actual_kwh": 64434.2,
+            "pred_kwh": 60703.8,
+            "abs_pct_err": 5.79
+          }
+        }
+      },
+      "lgbm_1m": {
+        "mean_abs_pct_err": 5.487,
+        "bias_pct": -5.631,
+        "per_day": {
+          "2013-11-19": {
+            "actual_kwh": 56913.1,
+            "pred_kwh": 56254.8,
+            "abs_pct_err": 1.157
+          },
+          "2013-11-20": {
+            "actual_kwh": 60990.7,
+            "pred_kwh": 56512.8,
+            "abs_pct_err": 7.342
+          },
+          "2014-01-12": {
+            "actual_kwh": 64434.2,
+            "pred_kwh": 59303.1,
+            "abs_pct_err": 7.963
+          }
+        }
+      },
+      "lgbm_2.86m": {
+        "mean_abs_pct_err": 3.292,
+        "bias_pct": -2.175,
+        "per_day": {
+          "2013-11-19": {
+            "actual_kwh": 56913.1,
+            "pred_kwh": 57980.2,
+            "abs_pct_err": 1.875
+          },
+          "2013-11-20": {
+            "actual_kwh": 60990.7,
+            "pred_kwh": 58811.5,
+            "abs_pct_err": 3.573
+          },
+          "2014-01-12": {
+            "actual_kwh": 64434.2,
+            "pred_kwh": 61580.7,
+            "abs_pct_err": 4.429
+          }
+        }
+      },
+      "tabpfn4_2.86m": {
+        "mean_abs_pct_err": 3.058,
+        "bias_pct": -3.106,
+        "per_day": {
+          "2013-11-19": {
+            "actual_kwh": 56913.1,
+            "pred_kwh": 56371.4,
+            "abs_pct_err": 0.952
+          },
+          "2013-11-20": {
+            "actual_kwh": 60990.7,
+            "pred_kwh": 57877.6,
+            "abs_pct_err": 5.104
+          },
+          "2014-01-12": {
+            "actual_kwh": 64434.2,
+            "pred_kwh": 62424.7,
+            "abs_pct_err": 3.119
+          }
+        }
+      }
+    }
+  }
+}

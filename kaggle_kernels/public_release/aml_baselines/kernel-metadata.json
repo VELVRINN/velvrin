@@ -1,0 +1,17 @@
+{
+  "id": "avioon/tabpfn-4-aml-baselines-duckdb-lightgbm",
+  "title": "TabPFN-4 AML Baselines (DuckDB + LightGBM)",
+  "code_file": "run_aml_baselines.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "ealtman2019/ibm-transactions-for-anti-money-laundering-aml"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,19 @@
+{
+  "id": "avioon/tabpfn4-london-energy-window3",
+  "title": "TabPFN4 London Energy Window3",
+  "code_file": "run_london_energy_window3.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "avioon/tabpfn4-private-token"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [
+    "avioon/tabpfn4-london-energy-baselines"
+  ],
+  "model_sources": []
+}

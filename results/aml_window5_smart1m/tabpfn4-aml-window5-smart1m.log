@@ -1,0 +1,15 @@
+[{"stream_name":"stdout","time":19.304911921,"data":"Authenticated tabpfn-client 0.11.6 (token never logged).\n"}
+,{"stream_name":"stdout","time":19.933240265,"data":"Window 5 (Smart-1M) Start Usage: Currently, you have used 16221074 of the allowed limit of 20000000 credits. The limit will reset at 2027-01-01 00:00:00 UTC.\n"}
+,{"stream_name":"stdout","time":30.397544258,"data":"Built Smart-1M fraud-retained dataset in 10.065s: {\"n_pool\": 4000000, \"n_pos_retained\": 3556, \"n_neg_sampled\": 996444, \"pi_true_train_pool\": 0.000889, \"pi_sampled_smart1m\": 0.003556, \"dal_pozzolo_beta\": 0.24933266, \"dal_pozzolo_ln_beta\": -1.388967}\n"}
+,{"stream_name":"stdout","time":189.581811571,"data":"\n"}
+,{"stream_name":"stdout","time":189.581857794,"data":"=== AML-V4-S1M-FRAUD RESULTS (RAW vs DAL POZZOLO RECALIBRATED) ===\n"}
+,{"stream_name":"stdout","time":189.581862899,"data":"  RAW: PR-AUC=0.5466 LL=0.00502 Brier=0.00079 ECE=0.00216 Alerts@90=482.2/10k\n"}
+,{"stream_name":"stdout","time":189.581907377,"data":"  CAL: PR-AUC=0.5466 LL=0.00397 Brier=0.00078 ECE=0.00039 Alerts@90=482.2/10k\n"}
+,{"stream_name":"stdout","time":189.58191495,"data":"  Wall: fit=82.2s pred=71.4s | billed=2,087,231 (est=2,006,799)\n"}
+,{"stream_name":"stderr","time":194.203354068,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":194.203399138,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":194.499715302,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":194.499747505,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":195.4221308,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":196.661583445,"data":"[NbConvertApp] Writing 347842 bytes to __results__.html\n"}
+]
