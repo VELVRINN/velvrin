@@ -1,6 +1,6 @@
 # Scaling TabPFN-4 Beyond the 1M-Row Wall: 4M AML Fraud & 2.86M Energy Grid Study
 
-> **Author**: Nishant bhati · **Advent of TabPFN-4 Submission** · **Tracks**: *Apply It* + *Integrate It* + *Get the Most Out of It*  
+> **Author**: Nishant bhati · **Repo**: [github.com/VELVRINN/velvrin](https://github.com/VELVRINN/velvrin) · **Advent of TabPFN-4 Submission** · **Tracks**: *Apply It* + *Integrate It* + *Get the Most Out of It*  
 > **Two industrial datasets (classification + regression), zero feature encoding, zero hyperparameter tuning, strict temporal splits with embargoes, 1,000-resample paired block-bootstrap 95% CIs, and a switch-on-tomorrow DuckDB → TabPFN-4 KV-cache nightly CLI.**
 
 ## Executive Summary
@@ -141,6 +141,8 @@
 ## 4. Track 2 Integration & One-Command Reproduction
 
 ```bash
+git clone https://github.com/VELVRINN/velvrin.git && cd velvrin
+
 # Regenerate ALL 1,000-resample paired block-bootstrap CIs & all 7 publication figures (0 API tokens)
 make reproduce
 

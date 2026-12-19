@@ -13,10 +13,15 @@ Build a winning €500 Advent of TabPFN-4 submission executing ALL heavy compute
 - **Final Quota Status**: **`18,308,305 / 20,000,000`** monthly used (**`1,691,695` remaining**; exact 1-token reconciliation). Today (`2026-12-19 UTC`) used **`4,297,374 / 5,000,000`** (`702,626` daily buffer).
 
 ## Done
-- **Narrated Walkthrough Video Rendered & Downloaded (0 TabPFN tokens, Kaggle Cloud CPU)**:
-  - `exports/walkthrough_1080p.mp4` (`49.67 MB`, `1920x1080`, `30 fps`, H.264 / AAC `48 kHz`), `exports/render_summary.json`, `exports/walkthrough.srt`.
-  - Kokoro-82M (`am_michael`, Python 3.12 venv + `torch==2.6.0+cpu`, build wall time `1,184.7s`).
-  - Honest note: Duration landed at **`260.07s` (`4:20`)** at the `1.32` speed clamp (above the `2:45–3:15` target window because the expanded phonetic script was longer than expected). Ready to tighten script to ~3:00 at natural `1.0×` speed if user wants a shorter cut.
+- **Narrated Walkthrough Video v11 Rendered & Downloaded (0 TabPFN tokens, Kaggle Cloud CPU)**:
+  - `exports/walkthrough_1080p.mp4` (`34.92 MB`, `1920x1080`, `30 fps`, H.264 / AAC `48 kHz`), `exports/render_summary.json`, `exports/walkthrough.srt`.
+  - Kokoro-82M (`am_michael`, Python 3.12 venv + `torch==2.6.0+cpu`, build wall time `459.0s`, 14 cues, all 11 slides).
+  - Duration: **`182.07s` (`3:02`)**, `tts_speed: 1.03`, `in_target_window_165_195s: true` (inside `2:50–3:10` target on first pass).
+  - Cue 7 stats verified exact: `+0.0899 PR-AUC and -0.00059 Log-Loss (p = 0.002), +3.03 pp Case Recall@1% (p = 0.010); Alerts@90% (-35.0/10k) is p = 0.174`.
+- **GitHub Repo Prepped & Switching to `VELVRINN/velvrin`**:
+  - MIT `LICENSE`, updated `.gitignore` (excludes `archive/`, `exports/`, `exports/*.mp4`, `exports/*.log`, `video_assets_staging/`, secrets), `Author: Nishant bhati` + repo/clone URL `https://github.com/VELVRINN/velvrin` in `README.md`.
+  - `make audit-secrets` and literal-secret scan passed (111 clean files; initial commit `864edda` on `main`).
+  - Remote `origin` switched from `nishantbhati561-cpu/duckpfn-scale-tabpfn4.git` (403 on cached `VELVRINN` Keychain) to `https://github.com/VELVRINN/velvrin.git` (public, empty, HTTP 200).
 - **Video Assets Built & Uploaded (0 TabPFN tokens)**:
   - `scripts/build_video_assets.py` -> 11 crisp 1920x1080 slides (`3.62 MB` total, visually verified) uploaded to private Kaggle dataset `avioon/tabpfn4-video-assets` (status `ready`).
 - **Window 4 (`avioon/tabpfn4-london-energy-window4`) — COMPLETE (`2,210,143` tokens)**:
@@ -31,7 +36,7 @@ Build a winning €500 Advent of TabPFN-4 submission executing ALL heavy compute
   - Verified `make reproduce`, `make dry-run`, `make audit-secrets`, headless Streamlit `AppTest` (0 exceptions, 0 deprecation warnings), and live `get_api_usage()`.
 
 ## In progress
-- Paused for user review of `exports/walkthrough_1080p.mp4` and before pushing anything public (GitHub repo or public Kaggle notebooks).
+- Pushing `main` to public `https://github.com/VELVRINN/velvrin.git` and awaiting user review of v11 `exports/walkthrough_1080p.mp4`.
 
 ## Decisions
 - `git 2.54.0` installed (not yet initialized, no `user.name`/`user.email`); `gh` CLI not installed.
@@ -41,4 +46,4 @@ Build a winning €500 Advent of TabPFN-4 submission executing ALL heavy compute
 - None.
 
 ## Next step
-- Await user approval on creating the public GitHub repo (install `gh` or provide remote URL + git author config), replacing/deleting `avioon/tabpfn4-private-token`, flipping `public_release` kernels public, and recording the 90s explainer video.
+- User previews `exports/walkthrough_1080p.mp4` (3:02), uploads to YouTube, and approves migrating Kaggle notebooks from `avioon/tabpfn4-private-token` to Kaggle Secrets + deleting the private dataset.
